@@ -725,7 +725,7 @@ USING (
                     public.is_class_master_for(
                         target_class_id,
                         (
-                            SELECT e.session_id
+                            SELECT e.id
                             FROM public.academic_sessions e
                             WHERE e.is_active = true
                             LIMIT 1
